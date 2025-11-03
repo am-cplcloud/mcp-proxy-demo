@@ -1,1 +1,1 @@
-Secret key = sk_test_1234567890abcdefghijklmnopqrstuvwxyz
+Disclaimer: Do not commit sensitive content like API keys or passwords directly to this repository.
