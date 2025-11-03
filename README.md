@@ -1,1 +1,1 @@
-# mcp-proxy-demo
+Secret key = sk_test_1234567890abcdefghijklmnopqrstuvwxyz
